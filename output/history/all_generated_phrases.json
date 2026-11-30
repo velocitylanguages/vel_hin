@@ -32149,7 +32149,28 @@
       "transliteration": "Main ab rukta hoon, shor kam ho jata hai.",
       "category": "Inner Peace",
       "generated_at": "2026-11-30T09:00:54.127081"
+    },
+    {
+      "english": "Wait, sabr se kaam ban jaata hai.",
+      "hindi": "रुको, सब्र से काम बन जाता है।",
+      "transliteration": "Ruko, sabr se kaam ban jaata hai",
+      "category": "Patience",
+      "generated_at": "2026-11-30T21:40:51.420148"
+    },
+    {
+      "english": "Take it slow, jaldi mat karo.",
+      "hindi": "धीरे चलो, जल्दी मत करो।",
+      "transliteration": "Dheere chalo, jaldi mat karo",
+      "category": "Patience",
+      "generated_at": "2026-11-30T21:40:51.420164"
+    },
+    {
+      "english": "Pause, phir soch ke bolo.",
+      "hindi": "रुको, फिर सोचकर बोलो।",
+      "transliteration": "Ruko, phir sochkar bolo",
+      "category": "Patience",
+      "generated_at": "2026-11-30T21:40:51.420166"
     }
   ],
-  "last_updated": "2026-11-30T09:00:54.127083"
+  "last_updated": "2026-11-30T21:40:51.420168"
 }
