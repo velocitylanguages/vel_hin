@@ -32191,7 +32191,28 @@
       "transliteration": "Meri sunne ke liye shukriya, judge kiye bina",
       "category": "Gratitude",
       "generated_at": "2026-12-01T07:19:05.726927"
+    },
+    {
+      "english": "One step at a time, don’t panic.",
+      "hindi": "एक कदम एक बार, घबराना नहीं।",
+      "transliteration": "Ek kadam ek baar, ghabrana nahin",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T16:40:16.754603"
+    },
+    {
+      "english": "I’m tired, but I’ll try again.",
+      "hindi": "थक गया हूँ, पर फिर कोशिश करूंगा।",
+      "transliteration": "Thak gaya hoon, par phir koshish karunga",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T16:40:16.754622"
+    },
+    {
+      "english": "Even if it takes longer, I go.",
+      "hindi": "जितना लगे लगे, मैं चलता रहूँगा।",
+      "transliteration": "Jitna lage lage, main chalta rahunga",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T16:40:16.754624"
     }
   ],
-  "last_updated": "2026-12-01T07:19:05.726929"
+  "last_updated": "2026-12-01T16:40:16.754627"
 }
