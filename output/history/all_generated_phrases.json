@@ -32401,7 +32401,28 @@
       "transliteration": "Kaam aadha karo, phir aage badhte raho",
       "category": "Purpose",
       "generated_at": "2026-12-05T08:28:05.489313"
+    },
+    {
+      "english": "Say “please,” then I speak clearly.",
+      "hindi": "पहले “कृपया” बोलूँ, फिर साफ़ बोलता हूँ।",
+      "transliteration": "Pehle “kripya” bolun, phir saaf bolta hoon.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T22:52:36.346370"
+    },
+    {
+      "english": "I nod, so they keep talking.",
+      "hindi": "मैं सिर हिलाता हूँ, ताकि वो बोलें।",
+      "transliteration": "Main sir hilata hoon, taaki woh bolen.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T22:52:36.346386"
+    },
+    {
+      "english": "If I miss, I ask again.",
+      "hindi": "अगर चूक गया, तो फिर से पूछता हूँ।",
+      "transliteration": "Agar chook gaya, to phir se poochhta hoon.",
+      "category": "Growth",
+      "generated_at": "2026-12-05T22:52:36.346388"
     }
   ],
-  "last_updated": "2026-12-05T08:28:05.489318"
+  "last_updated": "2026-12-05T22:52:36.346390"
 }
