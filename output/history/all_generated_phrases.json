@@ -32464,7 +32464,28 @@
       "transliteration": "Ek saans lo, phir se shuru karo",
       "category": "Success",
       "generated_at": "2026-12-06T17:27:55.396900"
+    },
+    {
+      "english": "I let go now, no more fights.",
+      "hindi": "अब मैं छोड़ देता",
+      "transliteration": "Ab main chhod deta/deti hoon, bas ladai nahi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T22:58:05.306845"
+    },
+    {
+      "english": "I stop replaying it, and breathe.",
+      "hindi": "मैं इसे दोहराना बंद करता",
+      "transliteration": "Main ise dohraana band karta/karti hoon, aur saans leta/leti hoon",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T22:58:05.306857"
+    },
+    {
+      "english": "I release the blame, it’s not mine.",
+      "hindi": "मैं दोष छोड़ देता",
+      "transliteration": "Main dosh chhod deta/deti hoon, ye mera nahi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T22:58:05.306858"
     }
   ],
-  "last_updated": "2026-12-06T17:27:55.396902"
+  "last_updated": "2026-12-06T22:58:05.306860"
 }
