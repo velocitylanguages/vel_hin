@@ -32443,7 +32443,28 @@
       "transliteration": "Peechhe mat bhaago, jo sahi lage chuno.",
       "category": "Wisdom",
       "generated_at": "2026-12-06T08:12:32.430246"
+    },
+    {
+      "english": "You can do this, step by step.",
+      "hindi": "तुम ये कर सकते हो, धीरे-धीरे।",
+      "transliteration": "Tum ye kar sakte ho, dheere-dheere",
+      "category": "Success",
+      "generated_at": "2026-12-06T17:27:55.396883"
+    },
+    {
+      "english": "Slow is fine, just don’t stop.",
+      "hindi": "धीरे भी चलेगा, बस रुकना मत।",
+      "transliteration": "Dheere bhi chalega, bas rukna mat",
+      "category": "Success",
+      "generated_at": "2026-12-06T17:27:55.396899"
+    },
+    {
+      "english": "Take a breath, then start again.",
+      "hindi": "एक सांस लो, फिर से शुरू करो।",
+      "transliteration": "Ek saans lo, phir se shuru karo",
+      "category": "Success",
+      "generated_at": "2026-12-06T17:27:55.396900"
     }
   ],
-  "last_updated": "2026-12-06T08:12:32.430248"
+  "last_updated": "2026-12-06T17:27:55.396902"
 }
