@@ -32527,7 +32527,28 @@
       "transliteration": "Ek pal do, phir socho.",
       "category": "Patience",
       "generated_at": "2026-12-07T22:07:51.521741"
+    },
+    {
+      "english": "I’ll try again, even if it hurts.",
+      "hindi": "दर्द हो, फिर भी मैं दोबारा कोशिश करूँगा।",
+      "transliteration": "Dard ho, phir bhi main dobaara koshish karunga.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T05:27:54.049121"
+    },
+    {
+      "english": "Mistakes happen, I don’t let them win.",
+      "hindi": "गलती हो जाती है, मैं उसे जीतने नहीं दूँगा।",
+      "transliteration": "Galti ho jaati hai, main use jeetne nahi dunga.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T05:27:54.049135"
+    },
+    {
+      "english": "Slow progress is still progress.",
+      "hindi": "धीमी प्रगति भी आखिर प्रगति है।",
+      "transliteration": "Dheemi pragati bhi aakhir pragati hai.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-08T05:27:54.049136"
     }
   ],
-  "last_updated": "2026-12-07T22:07:51.521743"
+  "last_updated": "2026-12-08T05:27:54.049138"
 }
