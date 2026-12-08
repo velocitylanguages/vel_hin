@@ -32569,7 +32569,28 @@
       "transliteration": "Apne sharir ko mehsus kijiye, phir saans len",
       "category": "Balance",
       "generated_at": "2026-12-08T11:18:02.158254"
+    },
+    {
+      "english": "I smile, and my heart feels light.",
+      "hindi": "मैं मुस्कुराता हूँ, दिल हल्का लगता है।",
+      "transliteration": "Main muskurata hoon, dil halka lagta hai.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:50:22.630540"
+    },
+    {
+      "english": "I pause, and everything feels okay.",
+      "hindi": "मैं रुकता हूँ, सब ठीक लगता है।",
+      "transliteration": "Main rukta hoon, sab theek lagta hai.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:50:22.630553"
+    },
+    {
+      "english": "Small wins make me feel proud.",
+      "hindi": "छोटी-छोटी जीत मुझे गर्व देती है।",
+      "transliteration": "Chhoti-chhoti jeet mujhe garv deti hai.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:50:22.630554"
     }
   ],
-  "last_updated": "2026-12-08T11:18:02.158255"
+  "last_updated": "2026-12-08T20:50:22.630556"
 }
