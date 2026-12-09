@@ -32611,7 +32611,28 @@
       "transliteration": "Aaj ek shaant, aasaan din ke liye shukriya",
       "category": "Gratitude",
       "generated_at": "2026-12-09T02:10:29.064597"
+    },
+    {
+      "english": "Right now, soften your breathing.",
+      "hindi": "अभी, सांस को हल्का सा नरम करें।",
+      "transliteration": "Abhi, saans ko halka sa naram karein",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T12:01:14.664207"
+    },
+    {
+      "english": "Feel your chest rise, then settle.",
+      "hindi": "सीने में सांस उठे, फिर टिक जाए।",
+      "transliteration": "Seene mein saans uthe, phir tik jaaye",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T12:01:14.664222"
+    },
+    {
+      "english": "Let your thoughts come and go.",
+      "hindi": "ख्याल आएँ, जाएँ—ठीक है।",
+      "transliteration": "Khayal aayen, jaayen— theek hai",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T12:01:14.664224"
     }
   ],
-  "last_updated": "2026-12-09T02:10:29.064599"
+  "last_updated": "2026-12-09T12:01:14.664225"
 }
