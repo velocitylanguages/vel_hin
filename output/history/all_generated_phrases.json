@@ -32590,7 +32590,28 @@
       "transliteration": "Chhoti-chhoti jeet mujhe garv deti hai.",
       "category": "Happiness",
       "generated_at": "2026-12-08T20:50:22.630554"
+    },
+    {
+      "english": "I’m grateful for your quick help today.",
+      "hindi": "आज आपकी तुरंत मदद के लिए धन्यवाद।",
+      "transliteration": "Aaj aapki turant madad ke liye dhanyavaad",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T02:10:29.064581"
+    },
+    {
+      "english": "Thanks for the little things you do.",
+      "hindi": "जो छोटी-छोटी चीजें आप करते हैं, उनके लिए धन्यवाद।",
+      "transliteration": "Jo chhoti-chhoti cheezein aap karte hain, unke liye dhanyavaad",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T02:10:29.064595"
+    },
+    {
+      "english": "I’m thankful for a calm, easy day.",
+      "hindi": "आज एक शांत, आसान दिन के लिए शुक्रिया।",
+      "transliteration": "Aaj ek shaant, aasaan din ke liye shukriya",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T02:10:29.064597"
     }
   ],
-  "last_updated": "2026-12-08T20:50:22.630556"
+  "last_updated": "2026-12-09T02:10:29.064599"
 }
