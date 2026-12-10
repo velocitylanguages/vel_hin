@@ -32674,7 +32674,28 @@
       "transliteration": "Dimaag bhatakne do, phir ek chuno",
       "category": "Creativity",
       "generated_at": "2026-12-10T06:27:57.953791"
+    },
+    {
+      "english": "You’re welcome, that’s no trouble at all.",
+      "hindi": "कोई बात नहीं, बिलकुल परेशानी नहीं।",
+      "transliteration": "Koi baat nahin, bilkul pareshani nahin.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:52:12.805777"
+    },
+    {
+      "english": "No worries, we’ll figure it out.",
+      "hindi": "कोई बात नहीं, हम संभाल लेंगे।",
+      "transliteration": "Koi baat nahin, hum sambhaal lenge.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:52:12.805796"
+    },
+    {
+      "english": "Slow down, take it easy, please.",
+      "hindi": "धीरे चलो, आराम से, प्लीज़।",
+      "transliteration": "Dheere chalo, aaram se, please.",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T14:52:12.805799"
     }
   ],
-  "last_updated": "2026-12-10T06:27:57.953793"
+  "last_updated": "2026-12-10T14:52:12.805800"
 }
