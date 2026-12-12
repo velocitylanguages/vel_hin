@@ -32779,7 +32779,28 @@
       "transliteration": "Rukna theek hai, main seekh raha hoon",
       "category": "Confidence",
       "generated_at": "2026-12-12T01:53:47.508156"
+    },
+    {
+      "english": "I shake inside, I still say yes.",
+      "hindi": "मेरे अंदर डर होता है, फिर भी हाँ कहता हूँ।",
+      "transliteration": "Mere andar darr hota hai, phir bhi haan kehta hoon.",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:28:37.225493"
+    },
+    {
+      "english": "Badi baat, pehle main try karta hoon.",
+      "hindi": "बड़ी बात नहीं, पहले मैं कोशिश करता हूँ।",
+      "transliteration": "Badi baat nahi, pehle main koshish karta hoon.",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:28:37.225510"
+    },
+    {
+      "english": "Aaj ghabrahat hai, फिर भी निकलता हूँ।",
+      "hindi": "आज घबराहट है, फिर भी निकलता हूँ।",
+      "transliteration": "Aaj ghabrahat hai, phir bhi nikalta hoon.",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:28:37.225513"
     }
   ],
-  "last_updated": "2026-12-12T01:53:47.508158"
+  "last_updated": "2026-12-12T08:28:37.225514"
 }
