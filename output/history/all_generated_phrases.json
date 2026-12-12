@@ -32800,7 +32800,28 @@
       "transliteration": "Aaj ghabrahat hai, phir bhi nikalta hoon.",
       "category": "Courage",
       "generated_at": "2026-12-12T08:28:37.225513"
+    },
+    {
+      "english": "Take a deep breath, relax.",
+      "hindi": "एक गहरी सांस लो, आराम करो।",
+      "transliteration": "Ek gahri saans lo, aaram karo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T15:06:47.398997"
+    },
+    {
+      "english": "Inhale slowly, let worry go.",
+      "hindi": "धीरे सांस लो, टेंशन छोड़ दो।",
+      "transliteration": "Dheere saans lo, tension chhod do.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T15:06:47.399014"
+    },
+    {
+      "english": "Exhale, and soften your grip.",
+      "hindi": "सांस छोड़ो, पकड़ ढीली करो।",
+      "transliteration": "Saans chhodo, pakad dheeli karo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T15:06:47.399030"
     }
   ],
-  "last_updated": "2026-12-12T08:28:37.225514"
+  "last_updated": "2026-12-12T15:06:47.399033"
 }
