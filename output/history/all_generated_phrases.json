@@ -32968,7 +32968,28 @@
       "transliteration": "Apne dimaag ko thoda dheela chhodo.",
       "category": "Balance",
       "generated_at": "2026-12-15T05:37:58.925208"
+    },
+    {
+      "english": "Drink water, then handle the rest.",
+      "hindi": "पानी पी लो, फिर बाकी देखो।",
+      "transliteration": "Paani pee lo, phir baaki dekho.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T13:02:24.501794"
+    },
+    {
+      "english": "You can start with just one page.",
+      "hindi": "बस एक पेज से शुरू कर लो।",
+      "transliteration": "Bas ek peej se shuru kar lo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T13:02:24.501812"
+    },
+    {
+      "english": "Try once more, even when it’s hard.",
+      "hindi": "एक बार फिर कोशिश करो, भले मुश्किल हो।",
+      "transliteration": "Ek baar phir koshish karo, bhale mushkil ho.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T13:02:24.501814"
     }
   ],
-  "last_updated": "2026-12-15T05:37:58.925210"
+  "last_updated": "2026-12-15T13:02:24.501816"
 }
