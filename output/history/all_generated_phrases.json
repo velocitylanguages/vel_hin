@@ -33073,7 +33073,28 @@
       "transliteration": "Meri madad karne ke liye dhanyavaad, kadam-dar-kadam.",
       "category": "Gratitude",
       "generated_at": "2026-12-16T11:57:19.300691"
+    },
+    {
+      "english": "Come sit, you look tired.",
+      "hindi": "आओ, बैठो, तुम्हें थकान लग रही है।",
+      "transliteration": "Aao, baitho, tumhein thakaan lag rahi hai",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T19:08:42.544082"
+    },
+    {
+      "english": "Your idea is really smart.",
+      "hindi": "तुम्हारा आइडिया सच में बढ़िया है।",
+      "transliteration": "Tumhara idea sach mein badhiya hai",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T19:08:42.544095"
+    },
+    {
+      "english": "I hope you feel better soon.",
+      "hindi": "भगवान करे, तुम्हें जल्दी अच्छा लगे।",
+      "transliteration": "Bhagwan kare, tumhein jaldi achha lage",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T19:08:42.544097"
     }
   ],
-  "last_updated": "2026-12-16T11:57:19.300693"
+  "last_updated": "2026-12-16T19:08:42.544099"
 }
