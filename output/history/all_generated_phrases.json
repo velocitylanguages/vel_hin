@@ -33052,7 +33052,28 @@
       "transliteration": "Apne aap se wada nibhate raho, chupchaap.",
       "category": "Success",
       "generated_at": "2026-12-16T07:48:27.624943"
+    },
+    {
+      "english": "Thank you for today’s calm, really.",
+      "hindi": "आज की शांति के लिए धन्यवाद, सच में।",
+      "transliteration": "Aaj ki shaanti ke liye dhanyavaad, sach mein.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T11:57:19.300671"
+    },
+    {
+      "english": "I’m thankful for your kind words today.",
+      "hindi": "आज आपकी मीठी बातों के लिए शुक्रिया।",
+      "transliteration": "Aaj aapki meethi baaton ke liye shukriya.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T11:57:19.300687"
+    },
+    {
+      "english": "Thanks for helping me, step by step.",
+      "hindi": "मेरी मदद करने के लिए धन्यवाद, कदम-दर-कदम।",
+      "transliteration": "Meri madad karne ke liye dhanyavaad, kadam-dar-kadam.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T11:57:19.300691"
     }
   ],
-  "last_updated": "2026-12-16T07:48:27.624945"
+  "last_updated": "2026-12-16T11:57:19.300693"
 }
