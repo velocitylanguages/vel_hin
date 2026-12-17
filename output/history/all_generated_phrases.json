@@ -33136,7 +33136,28 @@
       "transliteration": "Thoda samay do, zabaradasti mat karo.",
       "category": "Patience",
       "generated_at": "2026-12-17T06:38:36.914142"
+    },
+    {
+      "english": "I take a slow, steady breath.",
+      "hindi": "मैं धीरे से, स्थिर सांस लेता",
+      "transliteration": "Main dheere se, sthir saans leta/leti hoon.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T15:23:18.708981"
+    },
+    {
+      "english": "I’m calm, even when it’s hard.",
+      "hindi": "जब मुश्किल होती है, मैं शांत रहता",
+      "transliteration": "Jab mushkil hoti hai, main shaant rehta/rehti hoon.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T15:23:18.708997"
+    },
+    {
+      "english": "Today, I do it anyway.",
+      "hindi": "आज भी मैं कर लेता",
+      "transliteration": "Aaj bhi main kar leta/leti hoon.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T15:23:18.708999"
     }
   ],
-  "last_updated": "2026-12-17T06:38:36.914144"
+  "last_updated": "2026-12-17T15:23:18.709001"
 }
