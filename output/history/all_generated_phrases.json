@@ -33115,7 +33115,28 @@
       "transliteration": "Dheere chalo, jaldi karne ki zarurat nahi",
       "category": "Wisdom",
       "generated_at": "2026-12-16T23:16:27.283793"
+    },
+    {
+      "english": "Stay calm, things will work out.",
+      "hindi": "शांत रहो, सब ठीक हो जाएगा।",
+      "transliteration": "Shaant raho, sab theek ho jaayega.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T06:38:36.914123"
+    },
+    {
+      "english": "Don’t rush, listen first, then act.",
+      "hindi": "जल्दी मत करो, पहले सुनो, फिर करो।",
+      "transliteration": "Jaldi mat karo, pehle suno, phir karo.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T06:38:36.914140"
+    },
+    {
+      "english": "Give it time, don’t force it.",
+      "hindi": "थोड़ा समय दो, ज़बरदस्ती मत करो।",
+      "transliteration": "Thoda samay do, zabaradasti mat karo.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T06:38:36.914142"
     }
   ],
-  "last_updated": "2026-12-16T23:16:27.283795"
+  "last_updated": "2026-12-17T06:38:36.914144"
 }
