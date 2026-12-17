@@ -33157,7 +33157,28 @@
       "transliteration": "Aaj bhi main kar leta/leti hoon.",
       "category": "Strength",
       "generated_at": "2026-12-17T15:23:18.708999"
+    },
+    {
+      "english": "I forgive, and stop reliving it.",
+      "hindi": "मैं माफ करता",
+      "transliteration": "Main maaf karta/kaarti hoon, aur phir se nahin sochta/sochti.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T20:48:23.252176"
+    },
+    {
+      "english": "I forgive, even if it stings.",
+      "hindi": "मैं माफ कर देता",
+      "transliteration": "Main maaf kar deta/deti hoon, bhale chubhe.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T20:48:23.252193"
+    },
+    {
+      "english": "Today, I choose forgiveness over anger.",
+      "hindi": "आज मैं गुस्से की बजाय माफी चुनता",
+      "transliteration": "Aaj main gusse ki bajay mafi chunta/chunti hoon.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T20:48:23.252194"
     }
   ],
-  "last_updated": "2026-12-17T15:23:18.709001"
+  "last_updated": "2026-12-17T20:48:23.252196"
 }
