@@ -33199,7 +33199,28 @@
       "transliteration": "Kam bolo, zyada karo, roz.",
       "category": "Self Improvement",
       "generated_at": "2026-12-18T05:56:30.777768"
+    },
+    {
+      "english": "Please say that again, a bit slower.",
+      "hindi": "कृपया फिर से बोलिए, थोड़ा धीरे।",
+      "transliteration": "Kripya phir se boliye, thoda dheere.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T15:19:03.135431"
+    },
+    {
+      "english": "Where is the nearest bus stop?",
+      "hindi": "सबसे नजदीक बस स्टॉप कहाँ है?",
+      "transliteration": "Sabse najdeek bus stop kahan hai?",
+      "category": "Growth",
+      "generated_at": "2026-12-18T15:19:03.135449"
+    },
+    {
+      "english": "How do I get to the market?",
+      "hindi": "मैं बाजार कैसे जाऊँ?",
+      "transliteration": "Main bazaar kaise jaaun?",
+      "category": "Growth",
+      "generated_at": "2026-12-18T15:19:03.135452"
     }
   ],
-  "last_updated": "2026-12-18T05:56:30.777771"
+  "last_updated": "2026-12-18T15:19:03.135454"
 }
