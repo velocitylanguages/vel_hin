@@ -33451,7 +33451,28 @@
       "transliteration": "Main perfect nahin hoon, bas koshish kar raha hoon",
       "category": "Confidence",
       "generated_at": "2026-12-22T07:03:13.706159"
+    },
+    {
+      "english": "Tell me you’re okay, please.",
+      "hindi": "बस इतना कह दो, तुम ठीक हो।",
+      "transliteration": "Bas itna keh do, tum theek ho.",
+      "category": "Love",
+      "generated_at": "2026-12-22T16:30:48.575216"
+    },
+    {
+      "english": "I miss you, even in daytime.",
+      "hindi": "दिन में भी, तुम्हारी कमी लगती है।",
+      "transliteration": "Din mein bhi, tumhari kami lagti hai.",
+      "category": "Love",
+      "generated_at": "2026-12-22T16:30:48.575230"
+    },
+    {
+      "english": "When you smile, my heart relaxes.",
+      "hindi": "तुम मुस्कुराओ, तो दिल को सुकून मिलता है।",
+      "transliteration": "Tum muskurayo, to dil ko sukoon milta hai.",
+      "category": "Love",
+      "generated_at": "2026-12-22T16:30:48.575232"
     }
   ],
-  "last_updated": "2026-12-22T07:03:13.706161"
+  "last_updated": "2026-12-22T16:30:48.575234"
 }
