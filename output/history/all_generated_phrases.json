@@ -33430,7 +33430,28 @@
       "transliteration": "Kandhe neeche, jo tanaav hai woh chhodo",
       "category": "Balance",
       "generated_at": "2026-12-21T23:17:08.170790"
+    },
+    {
+      "english": "I can do this, don’t rush.",
+      "hindi": "मैं कर सकता हूँ, जल्दी नहीं करना।",
+      "transliteration": "Main kar sakta hoon, jaldi nahin karna",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T07:03:13.706137"
+    },
+    {
+      "english": "Take it easy, I’ll say it.",
+      "hindi": "आराम से, मैं कह दूँगा।",
+      "transliteration": "Aaram se, main keh dunga",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T07:03:13.706155"
+    },
+    {
+      "english": "I’m not perfect, but I’m trying.",
+      "hindi": "मैं परफेक्ट नहीं हूँ, बस कोशिश कर रहा हूँ।",
+      "transliteration": "Main perfect nahin hoon, bas koshish kar raha hoon",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T07:03:13.706159"
     }
   ],
-  "last_updated": "2026-12-21T23:17:08.170794"
+  "last_updated": "2026-12-22T07:03:13.706161"
 }
