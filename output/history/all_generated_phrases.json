@@ -33514,7 +33514,28 @@
       "transliteration": "Aaj kar lo, perfect nahi.",
       "category": "Success",
       "generated_at": "2026-12-23T06:34:23.725728"
+    },
+    {
+      "english": "Thank you for being kind to me.",
+      "hindi": "धन्यवाद, मेरे साथ इतने अच्छे रहे।",
+      "transliteration": "Dhanyavaad, mere saath itne achchhe rahe.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T16:07:37.724651"
+    },
+    {
+      "english": "I’m grateful for your honest support.",
+      "hindi": "मैं आपकी सच्ची मदद के लिए आभारी हूँ।",
+      "transliteration": "Main aapki sacchhi madad ke liye aabhaari hoon.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T16:07:37.724667"
+    },
+    {
+      "english": "Thanks for checking on me today.",
+      "hindi": "आज आपने मेरा हाल पूछ लिया, धन्यवाद।",
+      "transliteration": "Aaj aapne mera haal poochh liya, dhanyavaad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T16:07:37.724670"
     }
   ],
-  "last_updated": "2026-12-23T06:34:23.725730"
+  "last_updated": "2026-12-23T16:07:37.724672"
 }
