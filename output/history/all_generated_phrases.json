@@ -33535,7 +33535,28 @@
       "transliteration": "Aaj aapne mera haal poochh liya, dhanyavaad.",
       "category": "Gratitude",
       "generated_at": "2026-12-23T16:07:37.724670"
+    },
+    {
+      "english": "Feel your breath come and go.",
+      "hindi": "अपनी सांस को अंदर-बाहर महसूस करो।",
+      "transliteration": "Apni saans ko andar-bahar mehsoos karo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T21:36:42.289906"
+    },
+    {
+      "english": "Let your face relax, just a bit.",
+      "hindi": "बस थोड़ा चेहरा ढीला छोड़ो।",
+      "transliteration": "Bas thoda chehra dhila chhodo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T21:36:42.289922"
+    },
+    {
+      "english": "Notice sounds, and keep breathing.",
+      "hindi": "आवाज़ें सुनो, और सांस लेते रहो।",
+      "transliteration": "Awazen suno, aur saans lete raho",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T21:36:42.289924"
     }
   ],
-  "last_updated": "2026-12-23T16:07:37.724672"
+  "last_updated": "2026-12-23T21:36:42.289926"
 }
