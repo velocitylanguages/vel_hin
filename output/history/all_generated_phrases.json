@@ -33598,7 +33598,28 @@
       "transliteration": "Aaj main apne saath narmi rakhunga/rakhungi",
       "category": "Positive Life",
       "generated_at": "2026-12-24T15:55:19.240482"
+    },
+    {
+      "english": "Please, take a seat here.",
+      "hindi": "कृपया, यहाँ बैठ जाइए।",
+      "transliteration": "Kripya, yahan baith jaiye.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T21:34:04.409566"
+    },
+    {
+      "english": "I’ll carry it for you, okay?",
+      "hindi": "मैं आपके लिए ले चलूँगा, ठीक है?",
+      "transliteration": "Main aapke liye le chalunga, theek hai?",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T21:34:04.409577"
+    },
+    {
+      "english": "Let me know if you need help.",
+      "hindi": "अगर आपको मदद चाहिए, तो बताइए।",
+      "transliteration": "Agar aapko madad chahiye, to bataiye.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T21:34:04.409579"
     }
   ],
-  "last_updated": "2026-12-24T15:55:19.240484"
+  "last_updated": "2026-12-24T21:34:04.409581"
 }
