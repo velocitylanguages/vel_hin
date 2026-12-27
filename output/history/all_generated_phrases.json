@@ -33787,7 +33787,28 @@
       "transliteration": "Main khud ko samay deta hoon, aur aaram karta hoon.",
       "category": "Happiness",
       "generated_at": "2026-12-27T15:39:23.677081"
+    },
+    {
+      "english": "Breathe first, then respond calmly.",
+      "hindi": "पहले सांस लो, फिर शांत होकर जवाब दो।",
+      "transliteration": "Pehle saans lo, phir shaant hokar jawaab do.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T21:01:42.050805"
+    },
+    {
+      "english": "Give it space, don’t push.",
+      "hindi": "थोड़ा स्पेस दो, ज़ोर मत लगाओ।",
+      "transliteration": "Thoda space do, zor mat lagao.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T21:01:42.050818"
+    },
+    {
+      "english": "Let it take its own time.",
+      "hindi": "इसे अपने समय पर होने दो।",
+      "transliteration": "Ise apne samay par hone do.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T21:01:42.050820"
     }
   ],
-  "last_updated": "2026-12-27T15:39:23.677083"
+  "last_updated": "2026-12-27T21:01:42.050823"
 }
