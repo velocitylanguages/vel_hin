@@ -33745,7 +33745,28 @@
       "transliteration": "Tumhare chhote-chhote messages bhi din bana dete hain.",
       "category": "Friendship",
       "generated_at": "2026-12-26T20:34:40.771895"
+    },
+    {
+      "english": "Thank you for standing by me.",
+      "hindi": "आप मेरे साथ खड़े रहे, धन्यवाद।",
+      "transliteration": "Aap mere saath khade rahe, dhanyavaad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T06:35:14.888525"
+    },
+    {
+      "english": "I’m thankful for your little efforts.",
+      "hindi": "आपकी छोटी-छोटी कोशिशों के लिए धन्यवाद।",
+      "transliteration": "Aapki chhoti-chhoti koshishon ke liye dhanyavaad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T06:35:14.888538"
+    },
+    {
+      "english": "Thanks for making things easier for me.",
+      "hindi": "मेरे लिए सब आसान करने के लिए धन्यवाद।",
+      "transliteration": "Mere liye sab aasaan karne ke liye dhanyavaad.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T06:35:14.888540"
     }
   ],
-  "last_updated": "2026-12-26T20:34:40.771897"
+  "last_updated": "2026-12-27T06:35:14.888542"
 }
