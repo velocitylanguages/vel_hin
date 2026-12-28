@@ -33829,7 +33829,28 @@
       "transliteration": "Munh ka jabda dheela karo, chhod do",
       "category": "Balance",
       "generated_at": "2026-12-28T07:25:29.297692"
+    },
+    {
+      "english": "I show up, even when I’m nervous.",
+      "hindi": "मैं आ जाता हूँ, भले घबराहट हो।",
+      "transliteration": "Main aa jaata hoon, bhale ghabrahat ho.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T20:04:06.150624"
+    },
+    {
+      "english": "I take a breath, then I restart.",
+      "hindi": "मैं एक सांस लेता हूँ, फिर शुरू।",
+      "transliteration": "Main ek saans leta hoon, phir shuru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T20:04:06.150642"
+    },
+    {
+      "english": "I don’t wait for motivation; I start.",
+      "hindi": "मैं मोटिवेशन का इंतज़ार नहीं करता, मैं शुरू।",
+      "transliteration": "Main motivation ka intezaar nahi karta, main shuru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T20:04:06.150645"
     }
   ],
-  "last_updated": "2026-12-28T07:25:29.297694"
+  "last_updated": "2026-12-28T20:04:06.150647"
 }
