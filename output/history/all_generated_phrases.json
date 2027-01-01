@@ -34081,7 +34081,28 @@
       "transliteration": "Main bolunga, bhale hi thoda galat ho.",
       "category": "Confidence",
       "generated_at": "2027-01-01T07:40:16.355034"
+    },
+    {
+      "english": "I forgive you, and move ahead.",
+      "hindi": "मैं तुम्हें माफ कर देती",
+      "transliteration": "Main tumhe maaf kar deti/ deta hoon, aage badhti/ badhta hoon.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T16:55:19.832809"
+    },
+    {
+      "english": "It hurt, but I’m choosing forgiveness.",
+      "hindi": "दुख हुआ, पर मैं माफ करना चुनती",
+      "transliteration": "Dukh hua, par main maaf karna chunti/ chunta hoon.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T16:55:19.832820"
+    },
+    {
+      "english": "I’m letting go, no hard feelings.",
+      "hindi": "मैं छोड़ रही",
+      "transliteration": "Main chhod rahi/ raha hoon, mann mein koi kadvahat nahi.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T16:55:19.832822"
     }
   ],
-  "last_updated": "2027-01-01T07:40:16.355036"
+  "last_updated": "2027-01-01T16:55:19.832824"
 }
