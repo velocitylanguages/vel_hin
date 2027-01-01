@@ -34060,7 +34060,28 @@
       "transliteration": "Ye hindi mein kya kehte hain?",
       "category": "Growth",
       "generated_at": "2026-12-31T22:15:06.520023"
+    },
+    {
+      "english": "I can handle this conversation calmly.",
+      "hindi": "मैं इस बातचीत को आराम से कर सकता हूँ।",
+      "transliteration": "Main is baatचीत ko araam se kar sakta hoon.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T07:40:16.355018"
+    },
+    {
+      "english": "It’s okay, I’ll find the right word.",
+      "hindi": "ठीक है, मैं सही शब्द ढूँढ लूँगा।",
+      "transliteration": "Theek hai, main sahi shabd dhoondh loonga.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T07:40:16.355033"
+    },
+    {
+      "english": "I’ll speak, even if it’s imperfect.",
+      "hindi": "मैं बोलूँगा, भले ही थोड़ा गलत हो।",
+      "transliteration": "Main bolunga, bhale hi thoda galat ho.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T07:40:16.355034"
     }
   ],
-  "last_updated": "2026-12-31T22:15:06.520025"
+  "last_updated": "2027-01-01T07:40:16.355036"
 }
