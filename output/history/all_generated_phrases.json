@@ -34123,7 +34123,28 @@
       "transliteration": "Apne saath sakht nahi, jijnyasu bano",
       "category": "Self Improvement",
       "generated_at": "2027-01-01T22:28:43.111186"
+    },
+    {
+      "english": "You’re doing fine, keep going.",
+      "hindi": "तुम ठीक कर रहे हो, बस आगे बढ़ो।",
+      "transliteration": "Tum theek kar rahe ho, bas aage badho.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T07:09:02.708169"
+    },
+    {
+      "english": "Thanks for helping, I really appreciate it.",
+      "hindi": "मदद करने के लिए शुक्रिया, सच में धन्यवाद।",
+      "transliteration": "Madad karne ke liye shukriya, sach mein dhanyavaad.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T07:09:02.708186"
+    },
+    {
+      "english": "It’s okay, mistakes happen to everyone.",
+      "hindi": "कोई बात नहीं, सबकी गलतियाँ होती हैं।",
+      "transliteration": "Koi baat nahi, sabki galtiyaan hoti hain.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T07:09:02.708187"
     }
   ],
-  "last_updated": "2027-01-01T22:28:43.111188"
+  "last_updated": "2027-01-02T07:09:02.708189"
 }
